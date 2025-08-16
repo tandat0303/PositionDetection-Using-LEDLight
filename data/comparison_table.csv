@@ -1,0 +1,4 @@
+Model,MSE,RMSE,Mean Distance,ANN Improvement (%)
+ANN,0.025716,0.1604,0.1993,0.0
+Random Forest,0.09524,0.3086,0.3756,48.0
+Linear Regression,0.456722,0.6758,0.8288,76.3
